@@ -5,6 +5,8 @@ An end-to-end data analytics project analyzing 800K+ transactions from a UK-base
 
 Built with **Python** · **SQL** · **Power BI** · **DAX**
 
+[**View Live Dashboard →**](https://app.powerbi.com/groups/me/reports/9f5313b6-2979-4cee-9469-050dd540781b/732f34e17d0d89e4f561?experience=power-bi)
+
 ---
 
 ## The Business Problem
@@ -22,6 +24,20 @@ The retailer had no visibility into customer lifetime value, churn risk, or reve
 
 After cleaning (removing cancellations, null customer IDs, non-product stock codes, negative quantities, zero-price items): **802,679 rows** retained for analysis.
 
+## Dashboard Preview
+
+### Page 1 — Executive Overview
+<img width="1277" height="726" alt="image" src="https://github.com/user-attachments/assets/404192ee-c8be-4b88-851c-36fc2f4b2d3b" />
+
+### Page 2 — Customer Segmentation
+<img width="1325" height="725" alt="image" src="https://github.com/user-attachments/assets/6ce5b949-577a-432c-bef4-e161b18fdd22" />
+
+### Page 3 — Cohort Retention
+<img width="1307" height="725" alt="image" src="https://github.com/user-attachments/assets/871c8045-6759-482f-a441-577986d3edb7" />
+
+### Page 4 — Product Performance
+<img width="1311" height="716" alt="image" src="https://github.com/user-attachments/assets/489cad21-5996-473c-b0df-50080200ef42" />
+
 ## Project Structure
 
 ```
@@ -29,6 +45,7 @@ After cleaning (removing cancellations, null customer IDs, non-product stock cod
 ├── retail_queries.sql              # MySQL — 30+ analytical queries
 ├── ecommerce_dashboard.pbix       # Power BI — 4-page interactive dashboard
 ├── Business_Recommendations_Memo.pdf  # 1-page strategic recommendations
+├── screenshots/                    # Dashboard page screenshots
 ├── data/
 │   ├── retail_cleaned.csv          # Cleaned dataset (802K rows)
 │   ├── rfm_segments.csv            # RFM segmentation output
@@ -91,6 +108,10 @@ File: `retail_queries.sql` — 30+ queries covering:
 - Horizontal bar chart: top 10 products ranked by revenue
 - Product breakdown table with SKU, units sold, revenue, unique customers
 
+### Layer 4: Business Recommendations
+
+A 1-page strategic memo with prioritized, data-backed recommendations for stakeholders.
+
 ## Key Findings
 
 | Metric | Value |
@@ -127,7 +148,7 @@ File: `retail_queries.sql` — 30+ queries covering:
 
 1. **Notebook**: Open `01_data_cleaning.ipynb` in Google Colab or Jupyter
 2. **SQL**: Import `retail_cleaned.csv` into MySQL, then run `retail_queries.sql`
-3. **Dashboard**: Open `ecommerce_dashboard.pbix` in Power BI Desktop (requires the CSV files in `data/`)
+3. **Dashboard**: Open `ecommerce_dashboard.pbix` in Power BI Desktop (requires the CSV files in `data/`) or [view it online](https://app.powerbi.com/groups/me/reports/9f5313b6-2979-4cee-9469-050dd540781b/732f34e17d0d89e4f561?experience=power-bi)
 4. **Memo**: View `Business_Recommendations_Memo.pdf` for the strategic summary
 
 ---
